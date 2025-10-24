@@ -1,2 +1,0 @@
-# HSE-Hadidcheml
-HSE-Hadidchemal
